@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: airtubes
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 239.92387
+    height: 416
+  m_Offset: {x: 0.038068138, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 1024
+  m_Pivot: {x: 0.50015867, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 3ece295b1f529b247802035d0e9eab9b, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 57
+      topology: 0
+      firstVertex: 0
+      vertexCount: 19
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 080007000600120011000d0010000d0011000f000d0010000e000d000f0008000d000e0006000d00080005000d0006000b000d0005000c000b0005000a0009000800040008000900070008000400060007000400050006000400030005000400000003000400010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 19
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 380
+      _typelessdata: 0000203d00002b3e0000000000000000000000000000303d0000183e0000000000000000000000000000283d0000253e0000000000000000000000000000e03c0000803c0000000000000000000000000000103d0000503e0000000000000000000000000000c0bc000054bd000000000000000000000000000000bd0000033e000000000000000000000000000004bd0000233e000000000000000000000000000004bd0000243e000000000000000000000000000008bd0000503e00000000000000000000000000000cbd0000473e0000000000000000000000000000f03d00000ebe0000000000000000000000000000f03d000078bd000000000000000000000000000004bd000050be000000000000000000000000000040bd00004b3e00000000000000000000000000005cbd0000503e000000000000000000000000000084bd0000503e0000000000000000000000000000f0bd00004b3e0000000000000000000000000000f0bd000050be000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 239.92387
+      height: 416
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 1024, y: 120, z: 1024, w: 208}

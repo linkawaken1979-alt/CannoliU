@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: boxes-barrel
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 448
+    height: 232
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 444
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 15853538a059aef43963c0a236c5cfa8, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 93
+      topology: 0
+      firstVertex: 0
+      vertexCount: 33
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0500040020001f0001001d0002001d0001001e001d0002001a001d001e001c001d001a0019001c001a001b0018001a0019001a00180017001900180016001700180015001700160012001500160013001500120010001300120014001300100012000f001000110010000f000e000d000c000b000c000d0008000c000b000a0008000b00090008000a00070008000900060008000700030006000700050006000300040005000300010004000300000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 33
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 660
+      _typelessdata: 415c28be47af0c3e000000000000000000000000278138be71a166bd000000000000000000000000415c28bed60d263d0000000000000000000000003a0944be2ed41c3e0000000000000000000000004c914fbe352781bd00000000000000000000000019db6fbe000080be000000000000000000000000bbc194be09c485be0000000000000000000000003798a2be6cbf233e000000000000000000000000dbefe8be09c485be000000000000000000000000e4b3eebec214f93d000000000000000000000000b950f3be453eeb3d000000000000000000000000239ff5bec9675dbd0000000000000000000000009b9300bfd49c84be000000000000000000000000352701bf19db6fbd000000000000000000000000352701bf6a4e82be0000000000000000000000003527013fee77743e0000000000000000000000009b93003f78f4ca3d0000000000000000000000003527013f5a37183e0000000000000000000000008329f23e09c4853e0000000000000000000000003527013fdbef68be0000000000000000000000003527013f2781383d00000000000000000000000071a1e63e09c485be0000000000000000000000007312883e09c4853e0000000000000000000000006a4e823e09c485be000000000000000000000000c9675d3e0000803e0000000000000000000000008a7c563e58c676be00000000000000000000000078f44a3e9d04e23d000000000000000000000000fb1d3d3e453e6b3e0000000000000000000000002ed41c3d09c485be00000000000000000000000019dbefbc09c485be000000000000000000000000d0bac1bd4c91cf3d00000000000000000000000091cf3abe075364be000000000000000000000000e2424dbe9d0462be000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 448
+      height: 232
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 444, y: 224, z: 444, w: 116}

@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: WaterLines3
+  m_Rect:
+    serializedVersion: 2
+    x: 5.0761204
+    y: 12.07612
+    width: 277.84778
+    height: 42.847755
+  m_Offset: {x: 7.999982, y: -3.4999974}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Pivot: {x: 0.5287927, y: 0.4183155}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: c4d067067f2f8ff4e9f8fa3f937c8a2a, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 87
+      topology: 0
+      firstVertex: 0
+      vertexCount: 33
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000d0001000d00030020001f001c001e001c001f001b001c001e001d001c001b001a0019001800170018001900140018001700160014001700130014001600150014001300120011000f0010000f00110004000f0010000e000f0004000d000e0004000a000e000d0001000a000d000c000a00010009000a000c000b000a000900080007000600050006000700040006000500000004000500030004000000010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 33
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 660
+      _typelessdata: 14aea73f0000803e0000000000000000000000005c8f423f8fc2f53d00000000000000000000000014aea73f9a99193e0000000000000000000000000ad7a33e8fc2f53d000000000000000000000000f628dcbecdcccc3d0000000000000000000000009a9959bf0000803e000000000000000000000000ae4761bfcdcccc3d0000000000000000000000000ad763bf5c8f423e0000000000000000000000000ad763bf8fc2f53d0000000000000000000000003333933fcdcccc3d000000000000000000000000d7a3903f0ad7a33c0000000000000000000000003333933f8fc2753d0000000000000000000000007b148e3f8fc2f53d000000000000000000000000cdcccc3ecdcccc3d0000000000000000000000008fc2f53c0ad723bd0000000000000000000000001f858bbf0ad723bd0000000000000000000000003d0a97bf0ad7a33d00000000000000000000000048e19abf0ad7233d00000000000000000000000048e19abf0ad7a3bc000000000000000000000000d7a3f03e295c8fbd000000000000000000000000ae47e13eec5138be000000000000000000000000d7a3f03eb81e05be000000000000000000000000ae47e1bd295c8fbd000000000000000000000000a470bdbe0ad7a3bd00000000000000000000000014aec7beec5138be000000000000000000000000cdccccbe8fc2f5bd000000000000000000000000cdccccbe7b142ebe000000000000000000000000666666bfcdcc4c3e0000000000000000000000007b146ebfcdcccc3d000000000000000000000000666666bfb81e053e000000000000000000000000e17ab4bfcdcc4c3e000000000000000000000000f628bcbfec51383e000000000000000000000000f628bcbfcdcccc3d000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 5.0761204
+      y: 12.07612
+      width: 277.84778
+      height: 42.847755
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 100, y: 152, z: 100, w: 30}

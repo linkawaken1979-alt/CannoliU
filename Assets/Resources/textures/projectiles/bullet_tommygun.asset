@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: bullet_tommygun
+  m_Rect:
+    serializedVersion: 2
+    x: 18.02675
+    y: 14.07612
+    width: 94.89713
+    height: 18.847757
+  m_Offset: {x: -1.4753156, y: -0.06830525}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 139.8907
+  m_Pivot: {x: 0.48445353, y: 0.49637595}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 90e344c5794a8db49a2c59144197d893, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 21
+      topology: 0
+      firstVertex: 0
+      vertexCount: 9
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 080007000600050006000700040006000500000004000500030004000000010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 9
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 180
+      _typelessdata: 1f05ac3e7b148b3d0000000000000000000000000b57b33eec513ebd0000000000000000000000000b57b33e49e1783d0000000000000000000000006766923e7b148bbd00000000000000000000000053b819be7b148bbd000000000000000000000000723d6abe7b148b3d00000000000000000000000034b3a4be49e178bd0000000000000000000000002a5ca8be3e0a213d0000000000000000000000002a5ca8beec513ebd000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 18.02675
+      y: 14.07612
+      width: 94.89713
+      height: 18.847757
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 139.8907, y: 64, z: 139.8907, w: 23.5}

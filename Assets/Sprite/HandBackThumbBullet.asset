@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: HandBackThumbBullet
+  m_Rect:
+    serializedVersion: 2
+    x: 1
+    y: 3
+    width: 66
+    height: 68
+  m_Offset: {x: -23.107782, y: -9.458072}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.14988208, y: 0.3609107}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 1e3f6aeaf529b1a418f266a48c09c2f3, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 81
+      topology: 0
+      firstVertex: 0
+      vertexCount: 23
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000011001600140016001100150014001100120001000d0006000d00010009000d0006000200060001001000010012001100100012001300110012000100100000001100000010000f000e000a000c000a000e0009000a000c000d0009000c0008000a00090007000a0008000b000a000700090006000800040008000600070008000400050007000400060002000400030004000200050004000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 23
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 460
+      _typelessdata: 13848a3e7b5d493c000000000000000000000000b7f4873e80a48d3c000000000000000000000000b7f4873e529431bb000000000000000000000000cca28f3ec319163b0000000000000000000000006f138d3e4ff02ebd000000000000000000000000cca28f3e4ff02ebd0000000000000000000000005b65853ef3606cbd000000000000000000000000cca28f3ecce894bd00000000000000000000000013848a3ecce894bd0000000000000000000000005b65853eea6d80bd0000000000000000000000006f138d3e324ffbbd000000000000000000000000cca28f3e8edebdbd00000000000000000000000003873a3d5c815e3e000000000000000000000000ffd5823e5c815e3e000000000000000000000000b6974abd52aa3a3e000000000000000000000000b6974abd324ffbbd00000000000000000000000013848a3ee442043d000000000000000000000000cca28f3ee442043d000000000000000000000000cca28f3e48d3163e000000000000000000000000cca28f3ec5bd183d000000000000000000000000cca28f3eece3ee3b000000000000000000000000cca28f3ee442043d0000000000000000000000006f138d3eece3ee3b000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 1
+      y: 3
+      width: 66
+      height: 68
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 200, y: 10.892218, z: 200, w: 27.54193}

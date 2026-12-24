@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: SteigerPieceFront
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 532
+    height: 40
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 1024
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 295b7fc505cc512479717799f9ec94f5, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 48
+      topology: 0
+      firstVertex: 0
+      vertexCount: 20
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1300120011000d0011001200100011000d000e0010000d000f000e000d000c0000000a0006000a0000000b000a000600090008000700060007000800050007000600000005000600040005000000030004000000010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 20
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 400
+      _typelessdata: 000064bd000000bb0000000000000000000000000000b8bd0000a0bc000000000000000000000000000070bd0000a0bb000000000000000000000000000035be0000a0bc000000000000000000000000000051be000098bc000000000000000000000000000056be000088bc0000000000000000000000000000293e0000a03c00000000000000000000000000006ebe0000c0bb000000000000000000000000000085be0000a03c000000000000000000000000000085be0000603c0000000000000000000000000000353e0000a0bc0000000000000000000000000000353e0000403b000000000000000000000000000074bd0000a0bc0000000000000000000000000000853e0000a03c0000000000000000000000000000693e000088bc0000000000000000000000000000853e0000503c0000000000000000000000000000413e000088bc00000000000000000000000000003d3e000070bc00000000000000000000000000003b3e0000a03c00000000000000000000000000003b3e000050bc000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 532
+      height: 40
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 1024, y: 266, z: 1024, w: 20}

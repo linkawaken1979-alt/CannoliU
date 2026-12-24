@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: kitchen_broken-rack
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 276
+    height: 208
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 1024
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: a07baec4988729540ac828e0a5d41c9c, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 45
+      topology: 0
+      firstVertex: 0
+      vertexCount: 17
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 10000f000a0009000a000f000e000d000c000a000c000d000b000c000a0007000b000a00090007000a00080007000900010007000800060007000100020006000100040006000200030004000200050004000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 17
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 340
+      _typelessdata: 0000fc3d0000ce3d0000000000000000000000000000f83d0000d03d0000000000000000000000000000fc3d0000f83c00000000000000000000000000000a3e0000883c0000000000000000000000000000053e00000cbd00000000000000000000000000000a3e0000e0bc0000000000000000000000000000f23d000008bd0000000000000000000000000000ac3d0000d0bd000000000000000000000000000080bc0000d03d0000000000000000000000000000e8bc0000ba3d0000000000000000000000000000f2bd000020bc0000000000000000000000000000f2bd0000d0bd0000000000000000000000000000f6bd00007cbd00000000000000000000000000000abe0000f0bc00000000000000000000000000000abe000064bd0000000000000000000000000000f8bd0000883c0000000000000000000000000000fabd000000bc000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 276
+      height: 208
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 1024, y: 138, z: 1024, w: 104}

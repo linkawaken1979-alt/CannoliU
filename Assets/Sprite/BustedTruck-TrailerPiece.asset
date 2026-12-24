@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: BustedTruck-TrailerPiece
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 196
+    height: 116
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 1024
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: f49efebb96db3a94b933a9dcce95a364, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 63
+      topology: 0
+      firstVertex: 0
+      vertexCount: 21
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0c000d000a001400120013000d00130012000a000d00120005000a001200110010000b000f000b0010000e000b000f000d000b000e000c000b000d000a000b000c0007000b000a00040007000a00050004000a00090007000400060007000900080007000600050003000400010004000300000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 21
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 420
+      _typelessdata: 0000c43d0000003d0000000000000000000000000000b83d000000000000000000000000000000000000c43d0000203c0000000000000000000000000000ac3d0000503d0000000000000000000000000000a63d000080ba0000000000000000000000000000943d0000683d0000000000000000000000000000c23d0000a0bb0000000000000000000000000000c43d0000e8bc0000000000000000000000000000c43d000020bc0000000000000000000000000000be3d000000000000000000000000000000000000f83c000020bc0000000000000000000000000000883c000068bd000000000000000000000000000080bb000088bc0000000000000000000000000000a0bb000088bc0000000000000000000000000000d8bc0000a8bc000000000000000000000000000078bd000080bc0000000000000000000000000000c4bd0000a8bc0000000000000000000000000000c4bd000068bd0000000000000000000000000000d03c0000683d000000000000000000000000000090bc000030bc0000000000000000000000000000b8bc00000000000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 196
+      height: 116
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 1024, y: 98, z: 1024, w: 58}

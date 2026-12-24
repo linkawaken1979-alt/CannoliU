@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: door2_0
+  m_Rect:
+    serializedVersion: 2
+    x: 171
+    y: 0
+    width: 44
+    height: 266
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 43
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName: 
+  m_PackingTag: 
+  m_RenderDataKey:
+    4ef839b19881c6a4caf4f28131c8db3b: 21300000
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 2b8332072d1e441489e4baf52bfd1cb4, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 12
+      topology: 0
+      firstVertex: 0
+      vertexCount: 6
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 050004000100030001000400000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 6
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 120
+      _typelessdata: 0cfa023f18f44540000000000000573f0000053fb923ee3d18f445c0000000000000463f000000000cfa023f18f445c0000000000000573f000000003ce28ebd18f445400000000000003e3f0000053f0cfa02bff4053d400000000000002b3f0000023f0cfa02bfb9232ec00000000000002b3ff8ffff3c
+    textureRect:
+      serializedVersion: 2
+      x: 171
+      y: 0
+      width: 44
+      height: 266
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 171, y: 0}
+    settingsRaw: 67
+    uvTransform: {x: 43, y: 193, z: 43, w: 133}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 2b8332072d1e441489e4baf52bfd1cb4, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 12
+      topology: 0
+      firstVertex: 0
+      vertexCount: 6
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 050004000100030001000400000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 6
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 120
+      _typelessdata: 0cfa023f18f44540000000000000000000000000b923ee3d18f445c00000000000000000000000000cfa023f18f445c00000000000000000000000003ce28ebd18f445400000000000000000000000000cfa02bff4053d400000000000000000000000000cfa02bfb9232ec0000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 171
+      y: 0
+      width: 44
+      height: 266
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 171, y: 0}
+    settingsRaw: 67
+    uvTransform: {x: 43, y: 193, z: 43, w: 133}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []

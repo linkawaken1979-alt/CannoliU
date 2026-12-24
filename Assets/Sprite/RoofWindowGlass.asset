@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: RoofWindowGlass
+  m_Rect:
+    serializedVersion: 2
+    x: 12.047705
+    y: 6.0761204
+    width: 587.92554
+    height: 105.89713
+  m_Offset: {x: 1.9895365, y: -3.0246854}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 1024
+  m_Pivot: {x: 0.503384, y: 0.4714375}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 6eff6203b9dfb74428025a190e16faed, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 48
+      topology: 0
+      firstVertex: 0
+      vertexCount: 18
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 110010000f000e000f00100001000f000e000d0001000e000c0001000d000b0001000c000a0001000b00080001000a00070001000800090007000800060001000700050001000600040001000500030001000400000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 18
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 360
+      _typelessdata: 0000923e00001cbd0000000000000000000000000080903e000048bd0000000000000000000000000000923e00003cbd0000000000000000000000000000893e0000d0bc0000000000000000000000000000663e0000803a00000000000000000000000000002f3e0000143d0000000000000000000000000000113e0000583d0000000000000000000000000000803b0000583d000000000000000000000000000044bd0000603d000000000000000000000000000000000000603d00000000000000000000000000004cbd0000583d00000000000000000000000000000ebe0000583d00000000000000000000000000002ebe00000c3d000000000000000000000000000060be0000803b000000000000000000000000000091be000014bd000000000000000000000000000093be000048bd000000000000000000000000008093be000024bd000000000000000000000000000094be000040bd000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 12.047705
+      y: 6.0761204
+      width: 587.92554
+      height: 105.89713
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 1024, y: 308, z: 1024, w: 56}

@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: zombie-burns (effects)_00060
+  m_Rect:
+    serializedVersion: 2
+    x: 260.02673
+    y: 514.02673
+    width: 219.94649
+    height: 261.89713
+  m_Offset: {x: -10.999995, y: -118.37531}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.44998786, y: 0.048008353}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: f7f3d3ebfa96e1f48949114e56d62dcb, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 36
+      topology: 0
+      firstVertex: 0
+      vertexCount: 14
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0d000c000b000a000b000c0009000b000a00010009000a00020009000100060009000200070009000600080007000600050003000400010004000300000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 14
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 280
+      _typelessdata: ec51b8beb29d9f3f000000000000000000000000c3f528be83c00a3f000000000000000000000000295c8f3db29d9f3f0000000000000000000000009a99d9be2db29d3f00000000000000000000000052b8debe3bdf6f3f000000000000000000000000ec51f8be4160853f000000000000000000000000b81e053f0581d53e00000000000000000000000048e11a3fae9b44bd00000000000000000000000048e11a3fc320303e000000000000000000000000f628dc3e290681bd000000000000000000000000ae47a1be4d62903e000000000000000000000000c3f5a8be290681bd000000000000000000000000a470fdbeb8490c3e000000000000000000000000a470fdbe8f1203bc000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 260.02673
+      y: 514.02673
+      width: 219.94649
+      height: 261.89713
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 103, y: 270.59998}
+    settingsRaw: 67
+    uvTransform: {x: 200, y: 359, z: 200, w: 526.6}

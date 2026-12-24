@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Whip030_0
+  m_Rect:
+    serializedVersion: 2
+    x: 221
+    y: 218
+    width: 161
+    height: 129
+  m_Offset: {x: 11.8348875, y: 58.036457}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.5735086, y: 0.949895}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 5d1b7f40c7710e74da58fc24141f9026, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 27
+      topology: 0
+      firstVertex: 0
+      vertexCount: 9
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 070005000800060008000500020008000600040005000700010002000600000003000400050004000300010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 9
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 180
+      _typelessdata: 5fc8af3e8f5f043d0000000000000000000000002ece693e64c959be0000000000000000000000005fc8af3ebfd81cbf000000000000000000000000d46a83bef38b4fbe00000000000000000000000012759abe8f5f043d00000000000000000000000031fa85be2df9dabe000000000000000000000000ec44a7bd301607bf0000000000000000000000009760ecbe9ac92fbb0000000000000000000000009760ecbebfd81cbf000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 221
+      y: 218
+      width: 161
+      height: 129
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 232.8349, y: 276.03647}
+    settingsRaw: 67
+    uvTransform: {x: 200, y: 313.3349, z: 200, w: 340.53647}

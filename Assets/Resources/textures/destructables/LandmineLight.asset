@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: LandmineLight
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 224
+    height: 192
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 37306830caf95a64984eba630164bcb4, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 81
+      topology: 0
+      firstVertex: 0
+      vertexCount: 23
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1200160010000f00100016000e000f0016000d00160011001200110016000e0016000d00150014000b0013000b00140011000b00130010000b0011001200100011000f000b0010000e000b000f0009000b000e000d0009000e00010009000d0002000900010007000b0009000a000b0007000c000b000a00020008000900070009000800030007000800060007000300040006000300050004000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 23
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 460
+      _typelessdata: 0ad7e33e3d0a973e0000000000000000000000003d0ad73ea470bd3e0000000000000000000000000ad7e33ee17a943e000000000000000000000000295c0f3fc3f5a83e000000000000000000000000ae47013f9a9999be000000000000000000000000295c0f3f5c8f82be0000000000000000000000008fc2f53e0ad7a3be0000000000000000000000007b14ee3e6666a6be0000000000000000000000001f85eb3e3d0a973e0000000000000000000000001f85eb3e6666a6be000000000000000000000000d7a3f03e6666a6be0000000000000000000000007b140e3f8fc2f5be000000000000000000000000a470fd3eec51b8be00000000000000000000000052b89e3e8fc2f53e000000000000000000000000333333bef628dc3e000000000000000000000000333333bee17ad43e0000000000000000000000005c8f42be85ebd13e0000000000000000000000005c8fc2be8fc2f53e000000000000000000000000cdcc4cbe9a99d93e000000000000000000000000c3f508bf1f85eb3e000000000000000000000000295c0fbf1f85ab3e000000000000000000000000295c0fbf8fc2f5be0000000000000000000000005c8f42be52b8de3e000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 224
+      height: 192
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 200, y: 112, z: 200, w: 96}

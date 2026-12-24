@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: BackHandTrigger
+  m_Rect:
+    serializedVersion: 2
+    x: 456
+    y: 1929
+    width: 64
+    height: 60
+  m_Offset: {x: -25.61308, y: -2.4523206}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.09979565, y: 0.459128}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: f439ec4bfe96e874e99d8245a9ab3f56, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 12
+      topology: 0
+      firstVertex: 0
+      vertexCount: 6
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 050004000300000003000400010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 6
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 120
+      _typelessdata: 6ac7733ee827263e0000000000000000000000004f7d933e760e2fbd0000000000000000000000004f7d933ebfcb163e0000000000000000000000006ac7733e4c0b0dbe000000000000000000000000dccd02bde827263e000000000000000000000000dccd02bd4c0b0dbe000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 456
+      y: 1929
+      width: 64
+      height: 60
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 430.38693, y: 1926.5477}
+    settingsRaw: 67
+    uvTransform: {x: 200, y: 462.38693, z: 200, w: 1956.5477}

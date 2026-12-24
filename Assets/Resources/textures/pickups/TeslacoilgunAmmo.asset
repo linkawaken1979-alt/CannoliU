@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: TeslacoilgunAmmo
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 200
+    height: 173
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 9b53d011879e25047bc2786f5ed33fd8, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 84
+      topology: 0
+      firstVertex: 0
+      vertexCount: 21
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0b00090011000800110009001000110008000e001000080006000e00080007000e0006001300110014000f00140011000b001100130012000b00130001000b00120002000b00010004000b00020003000b0004000a000b00030010000f0011000e000f0010000c000f000e0007000c000e0005000c0007000d000c000500050009000a000b000a000900080009000500060008000500070006000500040002000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 21
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 420
+      _typelessdata: ae47a13ed7a3d03e000000000000000000000000cdcc8c3ea470dd3e000000000000000000000000ae47a13e6666c63e0000000000000000000000006666a63e1f85cb3e0000000000000000000000000ad7a33eae47c13e0000000000000000000000009a99d93e295caf3e000000000000000000000000b81ec53eae47c1be000000000000000000000000713dca3e0ad7c3be0000000000000000000000000000c03eae47c1be0000000000000000000000008fc2b53e7b14cebe0000000000000000000000001f85ab3e7b14ce3e0000000000000000000000008fc2b53e3333d3be0000000000000000000000000000003f8fc295be0000000000000000000000000000003f52b85e3e000000000000000000000000713dca3e1f85cbbe0000000000000000000000005c8fc23ea470ddbe000000000000000000000000a470bd3e8fc2d5be000000000000000000000000ec51b83e8fc2d5be000000000000000000000000295c8fbea470dd3e000000000000000000000000000000bf6666863e000000000000000000000000000000bfa470ddbe000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 200
+      height: 173
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 200, y: 100, z: 200, w: 86.5}

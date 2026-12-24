@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: CrateBusted
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 260
+    height: 216
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 1024
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: e64056f69c7c3664a9b5ccda37ed75da, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 78
+      topology: 0
+      firstVertex: 0
+      vertexCount: 25
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1800010017000200170001001600170002001500170016001400150016000f0015001400130015000f0010000f001400110013000f001200130011000f000d0011000e0011000d00120011000e0010000c000f000d000f000c000e000d000c000b000a000600070006000a00090008000700050007000800060007000500040006000500030004000500010004000300000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 25
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 500
+      _typelessdata: 000034bd0000d83d000000000000000000000000000000000000c4bd0000000000000000000000000000803b0000d83d000000000000000000000000000040bd0000ca3d0000000000000000000000000000dcbd0000d0bd0000000000000000000000000000f8bd0000c63d0000000000000000000000000000fabd0000b0bd0000000000000000000000000000febd0000e0bb000000000000000000000000000002be0000b83d000000000000000000000000000002be00009a3d000000000000000000000000000002be000000bd000000000000000000000000000002be00008abd0000000000000000000000000000023e0000303d0000000000000000000000000000003e000004bd0000000000000000000000000000023e000004bd0000000000000000000000000000fe3d000010bd0000000000000000000000000000f83d0000ac3d0000000000000000000000000000013e000018bd0000000000000000000000000000023e000018bd0000000000000000000000000000023e000070bd0000000000000000000000000000dc3d0000ca3d0000000000000000000000000000503d0000d8bd0000000000000000000000000000003d0000bc3d0000000000000000000000000000203c0000d8bd000000000000000000000000000040bb0000d2bd000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 260
+      height: 216
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 1024, y: 130, z: 1024, w: 108}

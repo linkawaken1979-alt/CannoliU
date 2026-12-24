@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: zombie_crawler_electrocutes_00046
+  m_Rect:
+    serializedVersion: 2
+    x: 1199.0284
+    y: 361.0761
+    width: 158.9448
+    height: 116.87257
+  m_Offset: {x: -13.500863, y: -52.712402}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Pivot: {x: 0.41505942, y: 0.048975393}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: f955a2a64c309a04f9ad46b1a2bd0e75, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 66
+      topology: 0
+      firstVertex: 0
+      vertexCount: 19
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0200090012001000120009001100100009000f000b000500030005000b0008000b000f000c0008000f000a0008000c0009000a000c000d0009000c000e000d000c0003000b000000080000000b000200000008000900020008000a0009000800070006000100040001000600030001000400050003000400000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 19
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 380
+      _typelessdata: 52b81e3f5260e5bc0000000000000000000000009a99193f71916dbd000000000000000000000000ae47213f5260e5bc000000000000000000000000713d0a3f29082c3d000000000000000000000000ec5138be04568e3f000000000000000000000000e17a943e04568e3f000000000000000000000000c3f528bf1a2fdd3e000000000000000000000000c3f528bf71916dbd000000000000000000000000d7a3303f2406813e0000000000000000000000009a99593f66916d3e000000000000000000000000295c4f3f2406813e000000000000000000000000713d0a3f7168113e0000000000000000000000000ad7633f2631083f0000000000000000000000009a99593f66916d3e0000000000000000000000000ad7633f94438b3e0000000000000000000000003d0a173f8d976e3f0000000000000000000000007b146e3f9aefa73d0000000000000000000000007b146e3f335e3a3e00000000000000000000000085eb513f5260e5bc000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 1199.0284
+      y: 361.0761
+      width: 158.9448
+      height: 116.87257
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 1137, y: 238.79999}
+    settingsRaw: 67
+    uvTransform: {x: 100, y: 1265, z: 100, w: 366.8}

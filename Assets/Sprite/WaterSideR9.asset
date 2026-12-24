@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: WaterSideR9
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 54.076122
+    width: 89.92388
+    height: 25.89713
+  m_Offset: {x: 17.03806, y: -21.024689}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 150
+  m_Pivot: {x: 0.689472, y: -0.31185398}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 46bbf526fb79b3440b4537c7e726111c, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 30
+      topology: 0
+      firstVertex: 0
+      vertexCount: 14
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0d000c000b000a000b000c0008000b000a00070008000a00090008000700060005000100040001000500030001000400000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 14
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 280
+      _typelessdata: 8c253f3e6da0533e000000000000000000000000e8b4013e0e745a3d0000000000000000000000008c253f3ee8b4013e0000000000000000000000008fc2f53d4f1b683e0000000000000000000000000e745abe4f1b683e000000000000000000000000efee6ebeec51383e000000000000000000000000efee6ebe0e745a3d000000000000000000000000898888be6da0533e000000000000000000000000f9c592be6a031d3e000000000000000000000000898888beec51383e000000000000000000000000c92f96be4f1b683e000000000000000000000000bcbbbbbe4f1be83d0000000000000000000000006da0d3be4f1b683e0000000000000000000000006da0d3be4f1be83d000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 54.076122
+      width: 89.92388
+      height: 25.89713
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 150, y: 62, z: 150, w: 46}

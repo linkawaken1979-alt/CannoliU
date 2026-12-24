@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: PlatformRusty2
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 828
+    height: 288
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 2ba12f886aecdda498cd1f67576a2278, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 81
+      topology: 0
+      firstVertex: 0
+      vertexCount: 29
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1c001b0017001a0017001b00090017001a00190018001500160015001800070016001800170007001800090007001700130015001600140015001300110014001300100011001300120011001000050004000d000f000d0004000e000d000f000a000d000e000b000d000a000c000b000a00090003000700060007000300080007000600050006000300040005000300010004000300000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 29
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 580
+      _typelessdata: 5c8f02408fc2353f00000000000000000000000048e1024014ae273f00000000000000000000000048e1024085eb313f0000000000000000000000009a990140ec51383f0000000000000000000000009a9901405c8f223f000000000000000000000000c3f5004014ae07bf000000000000000000000000295cff3fcdcc0cbf00000000000000000000000052b8fe3f333313bf000000000000000000000000295cff3f85eb11bf0000000000000000000000008fc2f53fec51383f0000000000000000000000000ad703405c8f223f000000000000000000000000e17a0440666606bf000000000000000000000000e17a04400000203f0000000000000000000000000ad7034014ae07bf0000000000000000000000005c8f02405c8f223f000000000000000000000000713d0240ae47213f000000000000000000000000e17a0440a4701dbf000000000000000000000000f62804403d0a37bf000000000000000000000000e17a04408fc235bf0000000000000000000000000ad7034048e11abf00000000000000000000000048e102403d0a37bf0000000000000000000000005c8f0240ec5138bf000000000000000000000000295cff3f48e11abf000000000000000000000000e17af43f5c8f223f000000000000000000000000e17a04c05c8f223f000000000000000000000000e17a04c0ec5138bf0000000000000000000000003333f33fe17a343f0000000000000000000000005c8ff23fd7a3303f0000000000000000000000005c8ff23f713d2a3f000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 828
+      height: 288
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 200, y: 414, z: 200, w: 144}

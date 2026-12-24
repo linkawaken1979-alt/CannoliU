@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: FlamethrowerAgainstWall0
+  m_Rect:
+    serializedVersion: 2
+    x: 125.07612
+    y: 110.07612
+    width: 239.84778
+    height: 381.84778
+  m_Offset: {x: -55.00001, y: 75}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 200
+  m_Pivot: {x: 0.27068785, y: 0.69641334}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: ec7a267c644ef48499e88e99b8c75896, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 81
+      topology: 0
+      firstVertex: 0
+      vertexCount: 29
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1c001b001a0019001a001b0018001a0019001700180019001400180017001600140017001500140016001300140015001000140013001200100013001100100012000e00100011000f0010000e000c000f000e000d000c000e000a000c000d000b000c000a0007000b000a00090007000a00080007000900040007000800060007000400050006000400030005000400000003000400010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 29
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 580
+      _typelessdata: 52b85e3f3333333e0000000000000000000000000000603fe17ad4be0000000000000000000000000000603fae47613d000000000000000000000000ec51583fc3f568bf000000000000000000000000e17a543f3333b33e0000000000000000000000003333533fb81e85bf000000000000000000000000b81e453f9a9999bf00000000000000000000000048e13a3f0000a0bf0000000000000000000000003d0a373fb81e053f0000000000000000000000006666263f295c0f3f00000000000000000000000085eb113fe17a143f00000000000000000000000085eb113f9a99a9bf0000000000000000000000000000003f713daabf0000000000000000000000001f85ab3ee17a143f00000000000000000000000048e17a3e295c0f3f0000000000000000000000008fc2753e713daabf000000000000000000000000b81e053e14aea7bf000000000000000000000000b81e853da470fd3e000000000000000000000000cdccccbcf628dc3e000000000000000000000000ec5138bda470bd3e000000000000000000000000ec51b8bd48e19abf000000000000000000000000cdccccbd8fc2753e0000000000000000000000008fc2f5bd8fc2f53c0000000000000000000000001f856bbeec51b8bd000000000000000000000000d7a370beec5188bf000000000000000000000000ae47a1be5c8f02bf000000000000000000000000ae47a1be0ad763bf0000000000000000000000006666a6be52b81ebf0000000000000000000000006666a6be14ae47bf000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 125.07612
+      y: 110.07612
+      width: 239.84778
+      height: 381.84778
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 200, y: 190, z: 200, w: 376}

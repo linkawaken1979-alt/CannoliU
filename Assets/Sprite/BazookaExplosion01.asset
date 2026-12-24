@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: BazookaExplosion01
+  m_Rect:
+    serializedVersion: 2
+    x: 74.067276
+    y: 18.036285
+    width: 334.85663
+    height: 329.8876
+  m_Offset: {x: 14.504413, y: 9.019912}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 82.5
+  m_Pivot: {x: 0.5433153, y: 0.5273424}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: d21305102318689488a0ab277fd29303, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 90
+      topology: 0
+      firstVertex: 0
+      vertexCount: 32
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 1f001e001b001d001b001e001c001b001d001a001b001c0019001b001a00180019001a001700190018001600170018001500170016001300150016001400150013001200140013001100120013000f001200110010000f0011000e000f0010000d000f000e000c000d000e000b000d000c000a000b000c0009000b000a00080009000a00070009000800050007000800060007000500040006000500030004000500010004000300000001000300020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 32
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 640
+      _typelessdata: bf61ed3fd072fe3e000000000000000000000000ae50dc3f2a411ebf000000000000000000000000bf61ed3f0e6b5fbe0000000000000000000000008d01d33fc853823f0000000000000000000000003d25c83fefee6ebf000000000000000000000000ea75a43f5ca1b83f000000000000000000000000bae8a23f7b1da9bf000000000000000000000000b9158a3f7cf0c1bf000000000000000000000000efee6e3f1da9d73f0000000000000000000000006db2493fdeddddbf0000000000000000000000008988083fbf61ed3f0000000000000000000000004c63c03ea0e5fcbf0000000000000000000000004a90a73e4f09f23f000000000000000000000000103e783df8e003c00000000000000000000000000c98463d4f09f23f000000000000000000000000103ef8bd58fb06c00000000000000000000000008d0153beefeeee3f0000000000000000000000004f09f2be5f47ea3f0000000000000000000000008d0153bf58fb06c0000000000000000000000000e9a28bbf9d3fcb3f0000000000000000000000006a0c98bf000000c00000000000000000000000009b6cb2bf7f96f3bf0000000000000000000000000c98c6bf6a0c983f000000000000000000000000bd8ed4bfae50dcbf0000000000000000000000000e6bdfbfaf23753f000000000000000000000000d072febf1a03a6bf000000000000000000000000308d01c0103ef83e000000000000000000000000f8e003c0a9d791bf00000000000000000000000058fb06c00e6b5f3e000000000000000000000000e9a20bc00c9846bc00000000000000000000000019300dc08a5ba1be00000000000000000000000019300dc0abaa2abf000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 74.067276
+      y: 18.036285
+      width: 334.85663
+      height: 329.8876
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 82.5, y: 256, z: 82.5, w: 192}
